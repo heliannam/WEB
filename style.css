@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    background-color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav {
+    width: 73%;
+    height: 92px;
+    margin: 0 auto;
+    padding-left: 70px;
+    background-color: azure;
+    box-shadow: 0 8px 12px #777777;
+}
+
+.logo {
+    display: inline-block;
+    margin-top: 32px;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+ul {
+    display: inline-block;
+    margin: 0 0 0 45px;
+    padding: 0;
+    list-style-type: none;
+}
+
+li {
+    display: inline-block;
+    margin-right: 25px;
+}
+
+li a {
+    display: inline-block;
+    padding-top: 37px;
+    padding-bottom: 15px;
+    color: #444444;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+main {
+    width: 90%;
+    max-width: 1350px;
+    min-height: 730px;
+    margin: 0 auto;
+    background-color: #ffffff;
+}
+
+.lisää {
+    margin: 0;
+    padding-top: 45px;
+    padding-left: 125px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.meistä {
+    width: 81%;
+    margin: 165px auto 45px auto;
+    padding: 70px 45px 70px 45px;
+    background-color: aqua;
+    overflow: hidden;
+}
+
+.meistä-kuva {
+    float: left;
+    width: 33%;
+    height: 250px;
+    background-color: #ffcccc;
+}
+
+.meistä-teksti {
+    float: left;
+    width: 61%;
+    margin-left: 40px;
+}
+
+.pieni-teksti {
+    margin: 0;
+    color: #010000;
+    font-size: 20px;
+}
+
+h1 {
+    margin: 3px 0 10px 0;
+    font-size: 26px;
+    font-weight: normal;
+}
+
+footer {
+    width: 90%;
+    max-width: 1350px;
+    height: 90px;
+    margin: 0 auto;
+    text-align: center;
+}
